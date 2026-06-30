@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Fitness Club is a premier gym offering state-of-the-art equipment, expert trainers, and a motivating environment to help you achieve your fitness goals. Join us today and start your fitness journey with us!">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/gym.jpg" type="image/x-icon">
+</head>
+
+<body class="home-page">
+
+    <nav>
+
+        <h1 onclick="window.location.href='index.html'">Fitness Club</h1>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</button>
+        <ul id="navLinks">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+            <li>
+                <a href="plans.html">Plans</a>
+            </li>
+            <li>
+                <a href="trainers.html">Trainers</a>
+            </li>
+            <li>
+                <a href="gallery.html">Gallery</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <section class="hero">
+
+        <h2>Build Your Dream Body</h2>
+
+        <p class="heroParagraph">
+            Join the best fitness club in the city.
+            Start your fitness journey today with expert trainers,
+            modern equipment, and a motivating environment designed
+            to help you achieve your health and strength goals.
+        </p>
+
+        <button onclick="goContact()">Join Now</button>
+        <div id="toast">Redirecting to Contact Page...</div>
+    </section>
+
+    <section class="page">
+
+        <h2 class="sectionTitle">Why Choose Us?</h2>
+
+        <p class="subParagraph">
+            At Fitness Club, we are committed to providing the best fitness experience for our members.
+            Our state-of-the-art facilities, expert trainers, and supportive community make us the ideal choice for
+            anyone looking to improve their health and fitness.
+            Whether you're a beginner or an experienced athlete, we have the expertise to help you reach your goals.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Modern Equipment</h3>
+
+                <p>
+                    We provide high quality gym machines
+                    for all workouts. Our equipments are regularly updated to ensure
+                    safe, and advanced training experience.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Expert Trainers</h3>
+
+                <p>
+                    Our trainers help members achieve
+                    fitness goals professionally.
+                    They guide you step by step with personalized
+                    workout plans and continuous support.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Healthy Environment</h3>
+
+                <p>
+                    Clean and motivating atmosphere
+                    for every member.
+                    We maintain hygiene, discipline, and a positive
+                    environment to keep you focused and motivated.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <p>
+            Fitness Club | Strength • Health • Motivation
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

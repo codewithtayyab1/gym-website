@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Fitness Club is a premier gym offering state-of-the-art equipment, expert trainers, and a motivating environment to help you achieve your fitness goals. Join us today and start your fitness journey with us!">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Fitness Club</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/gym.jpg" type="image/x-icon">
+</head>
+
+<body class="contact-page">
+
+    <nav>
+        <h1 onclick="window.location.href='index.html'">Fitness Club</h1>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</button>
+        <ul id="navLinks">
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+            <li>
+                <a href="plans.html">Plans</a>
+            </li>
+            <li>
+                <a href="trainers.html">Trainers</a>
+            </li>
+            <li>
+                <a href="gallery.html">Gallery</a>
+            </li>
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+        </ul>
+    </nav>
+
+    <section class="page">
+
+        <h2 class="sectionTitle">Contact Us</h2>
+
+        <form class="contact-form">
+
+            <input type="text" id="contactName" placeholder="Enter Name" required>
+
+            <input type="email" id="contactEmail" placeholder="Enter Email" required>
+
+            <textarea id="contactMsg" placeholder="Your Message" required></textarea>
+
+            <button type="button" onclick="submitForm()">
+                Submit
+            </button>
+        </form>
+        <p id="successMessage"></p>
+    </section>
+
+    <section class="page">
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Address</h3>
+                <p>Fitness Club, Main City Road</p>
+            </div>
+
+            <div class="card">
+                <h3>Phone</h3>
+                <p>+92 300 1234567</p>
+            </div>
+
+            <div class="card">
+                <h3>Email</h3>
+                <p>fitnessclub@gmail.com</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <div id="overlay"></div>
+
+    <div id="popup">
+        <h2>Form Submitted!</h2>
+        <p>Your message has been received. We will contact you soon.</p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+
+    <footer>
+
+        <p>
+            Fitness Club | Strength • Health • Motivation
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
